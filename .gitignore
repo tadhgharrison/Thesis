@@ -1,0 +1,23 @@
+# Data outputs - never commit participant data
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+
+# Virtual environment
+venv/
+.env/
+env/
+
+# Calibration files (generated at runtime)
+*.hdf5
+
+# Video outputs
+*.avi
+
+# OS files
+.DS_Store
+Thumbs.db
